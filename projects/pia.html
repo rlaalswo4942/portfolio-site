@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Pia — 음성 어시스턴트 · 김민재</title>
-<meta name="description" content="Windows용 상시 대기 음성 비서. 웨이크워드 인식과 명령 처리, 자체 번역 모듈을 내장한 핵심 프로젝트.">
+<meta name="description" content="부르면 대답하고 말로 컴퓨터를 움직이는 Windows 음성 비서. 대화 AI는 내 컴퓨터 안에서만 돌고, 하는 일을 홀로그램 화면으로 보여 줍니다.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%90%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="../assets/theme.css">
 </head>
@@ -19,62 +19,105 @@
 
 <div class="wrap">
   <header class="detail-head">
-    <p class="detail-tags">AI &amp; 음성 · 2026 · <span class="status faint">보류</span></p>
+    <p class="detail-tags">AI &amp; 음성 · 2026 · <span class="status outline">진행중</span></p>
     <h1>Pia — 음성 어시스턴트</h1>
     <div class="detail-links">
-      <span class="placeholder">GitHub 링크 추가 예정</span>
+      <a href="#demo">시연 영상 보기 ↓</a>
     </div>
   </header>
 
-  <p class="hook">부르면 대답하는 컴퓨터용 음성 비서입니다. 지금은 잠시 멈춰 있습니다.</p>
+  <p class="hook">부르면 대답하고 말로 컴퓨터를 움직이는, 매일 쓰는 음성 비서입니다.</p>
 
   <section class="d-block">
     <h2>한눈에 보기</h2>
     <div class="quad-grid">
       <div>
         <h3>무엇인가요</h3>
-        <p>컴퓨터용 시리·빅스비입니다. "피아야" 하고 부르면 말을 알아듣고 답합니다.</p>
+        <p>컴퓨터용 시리·빅스비입니다. "피아야" 하고 부르거나 박수를 두 번 치면 듣고 답합니다.</p>
       </div>
       <div>
         <h3>무엇이 다른가요</h3>
-        <p>대화를 외부 서버로 보내지 않고, 내 컴퓨터 안의 AI로만 답하게 했습니다.</p>
+        <p>대화 AI는 내 컴퓨터 안에서만 돌고, 지금 무엇을 하는지 홀로그램 화면으로 보여 줍니다.</p>
       </div>
       <div>
         <h3>어떻게 움직이나요</h3>
-        <p>부르면 듣고 → 글자로 바꾸고 → AI가 답을 만들고 → 목소리로 읽어 줍니다.</p>
+        <p>듣고 → 글자로 바꾸고 → 명령은 바로 실행, 질문은 AI가 답하고 → 목소리로 알려 줍니다.</p>
       </div>
       <div>
-        <h3>지금 상태 · 보류</h3>
-        <p>내 컴퓨터의 AI로는 품질이 부족해 멈췄고, 다시 시작할 방법을 찾는 중입니다.</p>
+        <h3>지금 상태 · 진행중</h3>
+        <p>11월 말 다시 시작해 매일 쓰는 중입니다. 매주 새 기능 후보를 자동으로 찾아 검사한 뒤 붙입니다.</p>
       </div>
     </div>
+  </section>
+
+  <section class="d-block" id="demo">
+    <h2>시연 영상</h2>
+    <div class="demo-videos">
+      <figure>
+        <video controls muted playsinline preload="metadata" poster="../assets/video/pia/hud-demo-poster.webp" width="1280" height="770">
+          <source src="../assets/video/pia/hud-demo.mp4" type="video/mp4">
+        </video>
+        <figcaption>가로 화면 시연 (1분 36초) — 부르기 · 앱 실행 · 질문 · 날씨 · 실패 · 손동작 메뉴</figcaption>
+      </figure>
+      <figure class="portrait">
+        <video controls muted loop playsinline preload="metadata" poster="../assets/video/pia/story-demo-poster.webp" width="720" height="1280">
+          <source src="../assets/video/pia/story-demo.mp4" type="video/mp4">
+        </video>
+        <figcaption>세로 시연 (25초) — 앱 실행 · 검색 · 날씨 · 알람</figcaption>
+      </figure>
+    </div>
+    <p class="media-note">두 영상 모두 실제 홀로그램 화면 코드에 예시 명령을 차례로 넣어 녹화했습니다. 마이크·카메라·AI 답·일정 값은 예시입니다.</p>
+  </section>
+
+  <section class="d-block">
+    <h2>화면 둘러보기</h2>
+    <div class="room-shots">
+      <figure><img src="../assets/img/pia/01-live.webp" alt="피아 홀로그램 화면이 실제로 실행 중인 모습. 가운데 파란 구체, 왼쪽 컴퓨터 자원 게이지, 오른쪽 시스템 기록" width="1276" height="718" loading="lazy"><figcaption>01 · 실제 실행 화면 — 기다리는 중 (12월 3일)</figcaption></figure>
+      <figure><img src="../assets/img/pia/02-wake.webp" alt="부르면 구체가 빛나며 인사하는 장면" width="1600" height="900" loading="lazy"><figcaption>02 · "피아야" — 인사하고 듣기 시작</figcaption></figure>
+      <figure><img src="../assets/img/pia/03-task-done.webp" alt="블렌더 열어 명령에 구체가 창 모양으로 바뀌고 작업 카드에 완료 도장이 찍힌 장면" width="1600" height="900" loading="lazy"><figcaption>03 · "블렌더 열어" — 창이 뜬 것까지 확인</figcaption></figure>
+      <figure><img src="../assets/img/pia/04-speaking.webp" alt="결과를 말하는 동안 자막이 나오는 장면" width="1600" height="900" loading="lazy"><figcaption>04 · 결과를 말하는 동안 작업 모양 유지</figcaption></figure>
+      <figure><img src="../assets/img/pia/05-task-failed.webp" alt="실행에 실패해 빨간 실패 도장이 찍힌 장면" width="1600" height="900" loading="lazy"><figcaption>05 · 실패도 그대로 — 빨간 도장</figcaption></figure>
+      <figure><img src="../assets/img/pia/06-gesture-menu.webp" alt="손동작 메뉴. 프로그램 칸들이 둥글게 놓이고 손가락 위치가 표시된 장면" width="1600" height="900" loading="lazy"><figcaption>06 · 손동작 메뉴 — 가리키고 집으면 실행</figcaption></figure>
+    </div>
+    <p class="media-note">01은 실제 실행 화면, 02~06은 같은 화면에 예시 상황을 넣어 확인한 장면입니다(06의 카메라 그림은 시험용).</p>
   </section>
 
   <details class="d-block more">
     <summary>기능 자세히</summary>
     <ul>
-      <li><strong>이름으로 깨우기</strong> — "피아야"라는 호출어를 들으면 바로 반응합니다. 평소에는 '기다림 → 듣기 → 처리 → 다시 기다림' 네 단계를 오갑니다.</li>
-      <li><strong>말 → 글자 → 생각 → 목소리</strong> — 들은 말을 글자로 바꾸고(Whisper), 내 컴퓨터 속 AI(Ollama, 한국어용으로 직접 조정한 pia-ko 모델)가 답을 만든 뒤, 다시 사람 목소리로 읽어 줍니다.</li>
-      <li><strong>블록처럼 끼워 넣는 구조</strong> — 호출어·AI·목소리·번역·기억·학습 같은 설정을 영역별 묶음(Block)으로 나눴습니다. 새 기능을 넣을 때 기존 부분을 건드리지 않고 블록 하나만 더 붙이면 됩니다.</li>
-      <li><strong>번역 내장</strong> — 외국어 4개와 한국어 사이를 오가는 번역 기능을 자체적으로 갖고 있습니다.</li>
-      <li><strong>나에게 맞춰지는 AI (장기 목표)</strong> — 나눈 대화를 계속 모아 AI를 내 말투에 맞게 조금씩 더 가르치는(LoRA 파인튜닝) 것이 목표입니다. 원칙은 "외부 AI 서비스는 코드를 짤 때 돕는 도구일 뿐, 피아의 두뇌는 내 컴퓨터 안의 AI만 쓴다"였습니다.</li>
+      <li><strong>부르는 법 두 가지</strong> — "피아야" 호출어, 또는 박수 두 번. 박수는 소리 크기와 소리 높이를 함께 봐서, 폰을 내려놓는 소리나 딸깍 소리에는 반응하지 않습니다.</li>
+      <li><strong>말로 컴퓨터 조작</strong> — 앱 열기, 인터넷·유튜브(구독 영상 틀기), 음량·재생, 알람 맞추기·지우기·바꾸기, 날씨, 검색. 크롬은 직접 만든 확장 프로그램으로 탭 이동·스크롤·클릭·글 입력까지 합니다.</li>
+      <li><strong>"했다"고 말하기 전에 확인</strong> — 앱을 열면 실제로 창이 떴는지 5초 동안 확인하고, 못 봤으면 "확인하지 못했어요"라고 솔직하게 말합니다.</li>
+      <li><strong>일정은 노션으로</strong> — "다음 주 화요일 3시에 면접 일정 추가해"라고 말하면 노션 일정표에 들어갑니다. 인터넷이 안 되면 컴퓨터에 먼저 저장했다가 1분마다 다시 보냅니다.</li>
+      <li><strong>컴퓨터 상태 질문</strong> — "배터리 얼마나 남았어", "와이파이 뭐야" 같은 질문에 실제 값을 읽어 답합니다.</li>
+      <li><strong>카메라 손동작</strong> — "손동작 켜"라고 하면 카메라로 손을 읽습니다. 브이 = 재생·멈춤, 엄지 위·아래 = 음량, 손바닥 = 메뉴, 검지 = 마우스 커서(집으면 클릭). 영상은 저장하지 않고 손가락 위치만 씁니다.</li>
+      <li><strong>홀로그램 화면(HUD)</strong> — 두 번째 모니터에 지금 상태(듣는 중·처리 중·말하는 중), 하는 일, 컴퓨터 자원, 기록을 보여 줍니다. 가운데 구체는 하는 일에 따라 창·돋보기·구름·시계 같은 모양으로 바뀝니다. 움직임은 연출이지만, 화면의 글자와 숫자는 모두 실제 값만 씁니다.</li>
+      <li><strong>듣는 동안 다른 소리 줄이기</strong> — 부르면 다른 앱 소리를 30%로 줄였다가 끝나면 되돌립니다. 피아 목소리 크기는 화면 아래 막대로 따로 맞춥니다.</li>
+      <li><strong>잘못 듣기 줄이기</strong> — 들어온 소리가 사람 말인지 한 번 더 확인해(Silero VAD) 잡음이 말로 바뀌는 일을 줄였습니다. "오후 세시에…"처럼 덜 끝난 말은 다음 말과 이어 붙여 처리합니다.</li>
+      <li><strong>번역 내장</strong> — 외국어 4개와 한국어 사이를 오가는 번역 기능을 갖고 있습니다.</li>
+      <li><strong>매주 스스로 업그레이드 후보 찾기</strong> — 매주 월요일 새벽, GitHub에서 인기 있는 프로젝트를 모아 피아에 쓸 만한 것을 하나 골라 '꺼진 상태'로 만들어 둡니다. 내 컴퓨터가 금지된 코드가 없는지, 명령 인식이 나빠지지 않았는지 검사해 통과한 것만 붙입니다. 첫 결과물이 위의 Silero VAD입니다.</li>
     </ul>
   </details>
 
   <details class="d-block more">
-    <summary>마이크를 고른 이야기</summary>
-    <p>음성 비서는 말을 잘 알아듣는 것이 먼저라 마이크를 세 번 바꿨습니다. 처음에는 컴퓨터가 기본으로 고른 마이크에서 아무 소리도 들어오지 않아, 하나씩 직접 녹음해 보며 제대로 된 마이크 번호를 찾아 고정했습니다. 다음 문제는 두 가지였습니다. 멀리서 말하면 못 알아듣고, 이어폰에서 나온 피아 목소리가 다시 마이크로 들어가 자기 말을 자기가 듣는 것이었습니다. 둘을 함께 풀려고 귀를 막지 않는 골전도 이어폰(Shokz OpenFit)으로 바꿨습니다.</p>
-    <p>그다음엔 소리를 4단계로 다듬는 과정(필요한 음역만 남기기 → 메아리 지우기 → 소리 크기 자동 맞추기 → 작은 잡음 막기)을 만들었습니다. 그런데 마지막 잡음 막기가 너무 세서 멀리서 말한 진짜 목소리까지 잘라 냈고, 그래서 강도를 다시 낮췄습니다. 잡음을 지우는 것과 목소리를 지키는 것 사이에서 계속 균형을 맞춘 과정이었습니다.</p>
+    <summary>개발 이야기</summary>
+    <p><strong>멈췄다가 다시 시작한 이유.</strong> 8월에 멈춘 건 직접 가르친 AI(pia-ko)의 품질 때문이었습니다. 원인을 찾아보니 학습 자료 41,815줄 중 피아다운 대화는 106줄뿐이라, 자기소개를 시키면 다른 사람인 척했습니다. 그래서 내 컴퓨터에서 돌릴 수 있는 작은 AI 6개를 같은 질문 10개로 비교해, 가장 자연스럽고 말을 덜 지어내는 Gemma 4(e4b)로 바꿨습니다. 여전히 대화는 내 컴퓨터 안에서만 처리합니다.</p>
+    <p><strong>답이 4초씩 늦던 이유.</strong> AI에 연결하는 주소를 'localhost'로 적었더니, 윈도우가 다른 방식부터 시도하느라 요청마다 2초씩 늦었습니다. 답 하나에 요청이 두 번이라 4초 손해였고, 주소를 '127.0.0.1'로 바꾸자 0.1~0.6초로 줄었습니다.</p>
+    <p><strong>명령을 알아듣는 비율 재기.</strong> 시험 문장 461개(명령 283 · 명령이 아닌 말 178)를 만들어 놓고 고쳤습니다. 고친 뒤에 새로 쓴 문장 111개로 다시 재 보니, 부른 뒤 명령을 알아듣는 비율은 56%에서 82%로, 영상 소리에 잘못 반응하는 비율은 7.5%에서 5.0%로 바뀌었습니다. 고칠 때 본 문장으로 재면 100%가 나오지만, 그건 부풀려진 숫자라 새 문장 쪽을 실제 실력으로 봅니다.</p>
+    <p><strong>박수를 못 알아듣던 일.</strong> 처음엔 폰을 책상에 내려놓는 소리에 반응하고 정작 박수에는 반응하지 않았습니다. 소리의 정체를 추측해서 기준을 정한 게 실수였습니다. 박수·폰·물건·마우스 소리를 차례로 직접 녹음해 보니 박수만 소리 높이가 920~1,750Hz에 모여 있었고, 이 기준으로 바꾼 뒤에는 박수에만 반응합니다.</p>
+    <p><strong>시연 중 음량이 0이 된 일.</strong> 손동작 시연 중 '엄지 아래'가 계속 잡혀 음량이 0까지 내려갔습니다. 한 번에 줄이는 양을 2%로 작게, 0.8초 이상 들고 있어야 실행, 한 번 들 때 최대 5번까지로 막았고, 손동작이 한 일은 모두 기록에 남깁니다.</p>
+    <p><strong>마이크를 고른 이야기.</strong> 컴퓨터가 기본으로 고른 마이크에서 아무 소리도 안 들어와, 하나씩 녹음해 보며 맞는 마이크를 찾아 고정했습니다. 멀리서 말하면 못 알아듣고 이어폰 소리가 다시 마이크로 들어가는 문제는 귀를 막지 않는 골전도 이어폰(Shokz OpenFit)으로 풀었습니다. 소리를 4단계로 다듬는 과정(필요한 음역만 남기기 → 메아리 지우기 → 크기 자동 맞추기 → 작은 잡음 막기)도 만들었는데, 잡음 막기가 너무 세서 멀리서 한 진짜 목소리까지 잘라 강도를 다시 낮췄습니다.</p>
+    <p><strong>보안 수정.</strong> 예전에 컴퓨터를 조작하는 기능에서, 말로 한 명령이 컴퓨터 명령어로 그대로 실행될 수 있는 위험이 있었습니다. 명령을 그대로 넘기지 않는 안전한 방식(shell=False)으로 바꿨고, 새 실행 기능을 넣을 때는 반드시 이 방식을 쓰기로 정했습니다.</p>
   </details>
 
   <details class="d-block more">
     <summary>남은 문제와 다음 할 일</summary>
     <ul>
-      <li>내 컴퓨터 안에서 돌릴 수 있는 AI(로컬 LLM)로는 원하는 품질이 나오지 않아 개발을 멈췄습니다.</li>
-      <li>앞으로는 외부 AI 서비스(LLM API)를 쓰거나, 작은 AI(SLM)만으로도 쓸 만한 수준까지 끌어올리는 방향으로 다시 시작할 예정입니다.</li>
-      <li>마이크가 소리를 제대로 받지 못해 잘 못 알아듣는 문제를 가장 먼저 다룰 계획입니다.</li>
-      <li>보안 문제 하나를 고쳤습니다. 예전에 컴퓨터를 조작하는 기능에서, 말로 한 명령이 컴퓨터 명령어로 그대로 실행될 수 있는 위험이 있었습니다. 명령을 그대로 넘기지 않는 안전한 방식(shell=False)으로 바꿨고, 새 실행 기능을 넣을 때는 반드시 이 방식을 쓰기로 정했습니다.</li>
-      <li>따로 떼어 실험하던 복사본(Pia_test)의 변경 내용이 본래 코드에 모두 합쳐졌는지 아직 확인하지 못했습니다.</li>
+      <li>처음 보는 문장 기준으로 명령을 알아듣는 비율이 약 82%입니다. "크롬 <em>브라우저</em> 열어줘"처럼 이름 앞뒤에 말이 붙으면 아직 놓칩니다.</li>
+      <li>영상 속 사람이 "크롬 열어"라고 말하면, 내가 한 말과 구분할 방법이 아직 없습니다.</li>
+      <li>손동작은 얼마나 오래 들고 있어야 하는지, 얼마나 가깝게 집어야 하는지 같은 기준을 실제 손으로 계속 맞추는 중입니다.</li>
+      <li>AI가 화면을 직접 보고 버튼을 고르게 하는 도구도 시험했지만, 지금 AI로는 정확도가 낮아(계산기 버튼 고르기 4번 중 1번 성공) 정해진 명령으로만 붙일 계획입니다.</li>
+      <li>장기 목표는 그대로입니다. 피아다운 대화 자료를 충분히 모아, 내 말투에 맞게 다시 가르친 AI를 만드는 것(LoRA 파인튜닝)입니다.</li>
     </ul>
   </details>
 
@@ -85,17 +128,18 @@
       <dt>STT · TTS</dt><dd>말을 글자로 바꾸는 기술(Speech-to-Text) · 글자를 목소리로 읽는 기술(Text-to-Speech).</dd>
       <dt>LLM</dt><dd>아주 많은 글을 배워 사람처럼 문장을 이해하고 만들어 내는 AI. ChatGPT 같은 서비스의 핵심 부품입니다.</dd>
       <dt>로컬 LLM</dt><dd>회사 서버가 아니라 내 컴퓨터 안에서 돌리는 LLM. 대화가 밖으로 나가지 않는 대신, 내 컴퓨터 성능만큼만 똑똑해집니다.</dd>
-      <dt>SLM</dt><dd>작은 언어 모델. LLM보다 가볍고 빠르지만 덜 똑똑합니다.</dd>
+      <dt>HUD</dt><dd>상태와 정보를 한 화면에 겹쳐 보여 주는 계기판 화면. 영화 속 아이언맨의 자비스 화면 같은 것입니다.</dd>
+      <dt>VAD</dt><dd>들어온 소리가 사람 말인지 가려내는 기술. 잡음을 말로 잘못 받아 적는 일을 줄여 줍니다.</dd>
+      <dt>확장 프로그램</dt><dd>크롬 같은 인터넷 창에 기능을 더하는 작은 프로그램.</dd>
       <dt>파인튜닝 · LoRA</dt><dd>이미 만들어진 AI를 내 자료로 조금 더 가르쳐 원하는 쪽으로 맞추는 것 · 그 작업을 가볍게 하는 방법.</dd>
-      <dt>API</dt><dd>다른 프로그램이나 서비스의 기능을 빌려 쓰는 창구.</dd>
     </dl>
   </details>
 
   <details class="d-block more">
     <summary>사용한 기술 · 맡은 일</summary>
-    <p class="stack-line mono">Python · FastAPI · Ollama(로컬 LLM) · Whisper · edge-tts/Kokoro/MeloTTS · Docker · discord.py</p>
+    <p class="stack-line mono">Python · Ollama(Gemma 4 e4b, 로컬) · faster-whisper(large-v3) · webrtcvad · Silero VAD · edge-tts · MediaPipe(손동작) · 크롬 확장(MV3) · Notion API · HTML Canvas(HUD) · NLLB·Opus-MT(번역) · PostgreSQL</p>
     <div class="role-tags">
-      <span>음성 사용 흐름 설계</span><span>명령 처리 과정 구현</span><span>보안 수정</span><span>기능 합치기</span>
+      <span>음성 사용 흐름 설계</span><span>명령 인식 개선·측정</span><span>홀로그램 화면 설계</span><span>보안 수정</span><span>자동 업그레이드 체계</span>
     </div>
     <p class="role-caption">개인 프로젝트 · 기획과 코드 작성 · AI 코딩 도우미(Claude Code)와 함께 작업</p>
   </details>

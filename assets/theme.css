@@ -734,3 +734,33 @@ details.more[open] { padding-bottom: 1.6rem; }
   color: var(--text-3);
   margin-top: 0.4rem;
 }
+
+/* 상세 페이지 시연 영상 (assets/video/<slug>/) — 가로 영상 옆에 세로 영상, 좁은 화면에선 위아래 */
+.demo-videos {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 12.5rem;
+  gap: 1rem;
+  align-items: start;
+}
+.demo-videos figure { margin: 0; }
+.demo-videos video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  background: #0b1118;
+}
+.demo-videos figcaption {
+  font-size: 0.8rem;
+  color: var(--text-3);
+  margin-top: 0.4rem;
+}
+.media-note {
+  font-size: 0.85rem;
+  color: var(--text-3);
+  margin: 0.9rem 0 0;
+}
+@media (max-width: 640px) {
+  .demo-videos { grid-template-columns: 1fr; }
+  .demo-videos figure.portrait { max-width: 18rem; }
+}
