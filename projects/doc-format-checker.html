@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>기록지 자동 보정 · 김민재</title>
+<meta name="description" content="발달재활 기록지 한글 파일을 감사 기준에 맞게 고쳐 주는 프로그램.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%90%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/theme.css">
+</head>
+<body>
+
+<nav class="detail-nav">
+  <div class="catnav-inner">
+    <a class="back-link" href="../index.html">← 전체 목록</a>
+    <span class="mk-mark">MK</span>
+  </div>
+</nav>
+
+<div class="wrap">
+  <header class="detail-head">
+    <p class="detail-tags">AI &amp; 음성 · 2026 · <span class="status filled">실사용</span></p>
+    <h1>기록지 자동 보정</h1>
+    <div class="detail-links">
+      <a href="https://rlaalswo4942.github.io/DocFormChecker/" target="_blank" rel="noopener">소개·설치 페이지 ↗</a>
+    </div>
+  </header>
+
+  <p class="hook">한글 파일을 끌어다 놓으면, 감사 기준에 맞게 알아서 고쳐 줍니다.</p>
+
+  <section class="d-block">
+    <h2>한눈에 보기</h2>
+    <div class="quad-grid">
+      <div>
+        <h3>무엇인가요</h3>
+        <p>발달재활 서비스의 기록지와 일정표를 바로잡아 주는 프로그램입니다.</p>
+      </div>
+      <div>
+        <h3>왜 필요한가요</h3>
+        <p>기록지는 정해진 형식을 지켜야 합니다. 손으로 하나씩 고치면 오래 걸리고 놓치기 쉽습니다.</p>
+      </div>
+      <div>
+        <h3>어떻게 쓰나요</h3>
+        <p>파일을 끌어다 놓으면 끝입니다. 바뀐 곳은 처음 열 때 한 번 알려 줍니다.</p>
+      </div>
+      <div>
+        <h3>지금 상태 · 실사용</h3>
+        <p>실제 작업자 노트북에서 쓰고 있습니다. 메모를 기록지로 바꾸는 기능을 더 만들고 있습니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <details class="d-block more">
+    <summary>기능 자세히</summary>
+    <ul>
+      <li>정해진 규칙으로 형식을 고치고, 문장은 노트북 안의 AI가 다듬음</li>
+      <li>AI가 인터넷에 연결되지 않고 노트북 안에서만 돌아감 — 기록이 밖으로 나가지 않음</li>
+      <li>원래 파일은 숨은 보관함에 30일 동안 둬서 언제든 되돌리기</li>
+      <li>한글로 쓰는 중에 단축키(Ctrl+Space)를 누르면 맞춤법 검사처럼 하나씩 확인</li>
+      <li>컴퓨터에 익숙하지 않은 사람도 쓰게, 설치와 사용을 한 번에 끝나게 만듦</li>
+    </ul>
+  </details>
+
+  <details class="d-block more">
+    <summary>남은 문제와 다음 할 일</summary>
+    <ul>
+      <li>상담 메모를 감사 형식 기록지로 바꾸는 기능을 만드는 중입니다.</li>
+      <li>처음 설치할 때 '게시자를 확인하지 못했습니다' 경고가 뜹니다. 실행을 누르면 됩니다.</li>
+    </ul>
+  </details>
+
+  <details class="d-block more">
+    <summary>어려운 말 풀이</summary>
+    <dl class="glossary">
+      <dt>발달재활 서비스</dt><dd>발달이 느린 아이를 돕는 치료 서비스. 회기마다 기록지를 씁니다.</dd>
+      <dt>감사</dt><dd>기록이 기준대로 쓰였는지 기관이 검사하는 일.</dd>
+      <dt>로컬 AI</dt><dd>인터넷 없이 내 컴퓨터 안에서만 돌아가는 AI.</dd>
+      <dt>한글 파일</dt><dd>한컴오피스 한글로 만든 문서 파일.</dd>
+    </dl>
+  </details>
+
+  <details class="d-block more">
+    <summary>사용한 기술 · 맡은 일</summary>
+    <p class="stack-line mono">Python · Ollama(gemma4) · 한글 문서 처리</p>
+    <div class="role-tags">
+      <span>기획</span><span>보정 규칙</span><span>설치 묶음</span>
+    </div>
+    <p class="role-caption">개인 프로젝트 · 실제 작업자 의뢰 · 아이들의 기록은 공개하지 않음 · AI 코딩 도우미(Claude Code)와 함께 작업</p>
+  </details>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span class="mk-mark large">MK</span>
+    <p class="footer-role">AI/AX Planner &amp; Creator</p>
+    <div class="footer-links">
+      <a href="mailto:c.minjae.k@gmail.com">c.minjae.k@gmail.com</a>
+      <a href="https://mkim.vercel.app">mkim.vercel.app</a>
+    </div>
+    <div class="footer-bottom">
+      <span>김민재 · MinJae Kim</span>
+      <span>Project Index — 2026.12.19</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
