@@ -19,7 +19,7 @@
 
 <div class="wrap">
   <header class="detail-head">
-    <p class="detail-tags">데스크톱 유틸리티 · 2026 · <span class="status outline">진행중</span></p>
+    <p class="detail-tags">데스크톱 유틸리티 · 2026 · <span class="status faint">보류</span></p>
     <h1>시선 마우스</h1>
     <div class="detail-links">
       <span class="placeholder">GitHub 링크 추가 예정</span>
@@ -44,8 +44,8 @@
         <p>눈을 1초 감았다 뜨면 켜지고, 보면서 두 번 깜빡이면 클릭됩니다.</p>
       </div>
       <div>
-        <h3>지금 상태 · 진행 중</h3>
-        <p>만드는 중. 아직 조금 빗나가서, 가까운 버튼에 붙여 주며 보완하고 있습니다.</p>
+        <h3>지금 상태 · 보류</h3>
+        <p>잠시 멈춤. 11월 27일, 눈이 피곤해서 맞추기(보정)를 멈췄습니다. 나중에 이어서 맞출 예정입니다.</p>
       </div>
     </div>
   </section>
@@ -54,7 +54,7 @@
     <summary>기능 자세히</summary>
     <ul>
       <li><strong>눈이 보는 곳 계산</strong> — 얼굴의 점 478개(MediaPipe)를 읽어 눈동자 위치·눈 방향·머리 각도 같은 특징 20개로 줄이고, 모니터마다 따로 익힌 계산식(릿지 회귀)으로 화면 위 위치를 예측</li>
-      <li><strong>손 없이 켜고 끄기</strong> — 로그인하면 기다리는 상태로 자동 시작. 웹캠을 보고 눈을 1초 감았다 뜨면 켜지고 꺼짐</li>
+      <li><strong>손 없이 켜고 끄기</strong> — 시작 메뉴에서 켜면 기다리는 상태가 됨(켜 두면 웹캠을 계속 붙잡아 다른 프로그램이 카메라를 못 써서, 로그인 자동 시작은 뺌). 웹캠을 보고 눈을 1초 감았다 뜨면 켜지고 꺼짐</li>
       <li><strong>두 번 깜빡여 클릭</strong> — 누를 곳을 보고 두 번 깜빡임. 윈도우가 알려 주는 버튼 위치(UI Automation)를 이용해 가까운 버튼에 자동으로 붙고(스냅), 실제 마우스 커서를 움직이지 않고 누르기 때문에 진짜 마우스와 따로 동작</li>
       <li><strong>처음 맞추기(보정)</strong> — 화면 끝까지 퍼진 점 16개를 차례로 보는데, 눈이 실제로 그 점에 도착해 머물 때만 기록. 단계 사이 쉬는 시간과 소리 안내가 있음. 웹캠이 조금 움직였을 때는 점 5개로 빠르게 다시 맞춤</li>
       <li><strong>모니터 두 대 지원</strong> — 화면마다 따로 계산하고 어느 화면을 보는지 판별. 시선 점이 덜덜 떨리지 않게 부드럽게 다듬는 필터(One Euro) 사용</li>
@@ -105,7 +105,7 @@
     </div>
     <div class="footer-bottom">
       <span>김민재 · MinJae Kim</span>
-      <span>Project Index — 2026.11.27</span>
+      <span>Project Index — 2026.12.19</span>
     </div>
   </div>
 </footer>
